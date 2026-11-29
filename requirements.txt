@@ -1,0 +1,18 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+streamlit==1.41.1
+pandas==2.2.3
+openpyxl==3.1.5
+python-dateutil==2.9.0.post0
+pydantic==2.10.4
+python-multipart==0.0.20
+Pillow==11.1.0
+opencv-python-headless==4.10.0.84
+numpy==2.2.1
+pypdfium2==4.30.0
+pytesseract==0.3.13
+# Optional, recommended for Arabic + English OCR:
+# paddleocr>=2.9.1
+# paddlepaddle>=3.0.0
+pytest==8.3.4
+httpx==0.28.1
