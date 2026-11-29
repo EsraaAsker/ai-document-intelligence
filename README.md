@@ -65,6 +65,14 @@ The included suite uses synthetic, original text fixtures (no third-party invoic
 
 The application is designed for a clean two-column review workflow: OCR text on the left, editable fields and confidence labels on the right. To create a local screenshot/demo, start both processes, upload a licensed invoice or your own document, and capture the Streamlit page. No copyrighted sample invoices are bundled.
 
+Live demo captures using an original synthetic Arabic/English invoice:
+
+![Invoice upload screen](screenshots/01-upload-screen.webp)
+
+![OCR text and editable extracted fields](screenshots/02-review-screen.webp)
+
+![Validated numeric fields and JSON/Excel export](screenshots/03-export-controls.webp)
+
 ## Limitations
 
 - OCR quality is not guaranteed; low-resolution, skewed, handwritten, or complex table invoices may need manual review.
